@@ -1,0 +1,6 @@
+[package]
+name = "rust-helpdesk-cli-550"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
